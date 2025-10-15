@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Reset OTP</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      color: #333333;
+    }
+    .container {
+      max-width: 500px;
+      margin: 40px auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+    .header {
+      background: linear-gradient(135deg, #007BFF, #00C6FF);
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 20px;
+      font-weight: 600;
+    }
+    .content {
+      padding: 30px 25px;
+      text-align: center;
+    }
+    .content p {
+      font-size: 15px;
+      color: #555555;
+      margin-bottom: 20px;
+    }
+    .otp-box {
+      display: inline-block;
+      background: #f0f7ff;
+      border: 2px dashed #007BFF;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-size: 22px;
+      letter-spacing: 5px;
+      color: #007BFF;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .footer {
+      background: #f1f1f1;
+      text-align: center;
+      padding: 12px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      Password Reset Verification
+    </div>
+    <div class="content">
+      <p>Hello user,</p>
+      <p>We received a request to reset your password. Use the OTP below to complete the process:</p>
+      <div class="otp-box">{{otp}}</div>
+      <p>This OTP will expire in <strong>10 minutes</strong>.</p>
+      <p>If you didn’t request this, you can safely ignore this email.</p>
+    </div>
+    <div class="footer">
+      © 2025 Authentication. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
